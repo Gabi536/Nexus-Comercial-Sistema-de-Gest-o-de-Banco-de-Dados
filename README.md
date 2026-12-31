@@ -131,7 +131,7 @@ São verificadas informações como:
 Demonstrações do projeto
 O projeto possui demonstrações em vídeo para apresentar as funcionalidades desenvolvidas.
 [Vídeo fixado com todos os arquivos do projeto.](https://youtu.be/arsmG8OBBWc)
-[Vídeo fixado com todos os arquivos do projeto.]([https://youtu.be/arsmG8OBBWc](https://youtu.be/mLqBLWnGldU))
+[Vídeo fixado com todos os arquivos do projeto.](https://youtu.be/mLqBLWnGldU))
 
 
 Como executar
