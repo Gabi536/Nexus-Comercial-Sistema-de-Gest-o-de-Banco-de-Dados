@@ -130,7 +130,9 @@ São verificadas informações como:
 - Tipo de backup realizado.
 Demonstrações do projeto
 O projeto possui demonstrações em vídeo para apresentar as funcionalidades desenvolvidas.
-Vídeo fixado com todos os arquivos do projeto.
+[Vídeo fixado com todos os arquivos do projeto.](https://youtu.be/arsmG8OBBWc)
+[Vídeo fixado com todos os arquivos do projeto.]([https://youtu.be/arsmG8OBBWc](https://youtu.be/mLqBLWnGldU))
+
 
 Como executar
 1. Instale e configure o Microsoft SQL Server.
