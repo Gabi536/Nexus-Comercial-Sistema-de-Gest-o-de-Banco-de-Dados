@@ -130,8 +130,8 @@ São verificadas informações como:
 - Tipo de backup realizado.
 Demonstrações do projeto
 O projeto possui demonstrações em vídeo para apresentar as funcionalidades desenvolvidas.
-[Vídeo 1 fixado com todos os arquivos do projeto.](https://youtu.be/arsmG8OBBWc)
-[Vídeo 2 fixado com todos os arquivos do projeto.](https://youtu.be/mLqBLWnGldU))
+[Vídeo 1 do projeto.](https://youtu.be/arsmG8OBBWc)
+[Vídeo 2 do projeto.](https://youtu.be/mLqBLWnGldU))
 
 
 Como executar
